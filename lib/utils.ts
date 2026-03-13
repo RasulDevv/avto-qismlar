@@ -6,7 +6,7 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export function formatPrice(price: number) {
-  return new Intl.NumberFormat('uz-UZ').format(price) + ' so'm';
+  return new Intl.NumberFormat('uz-UZ').format(price) + " so'm";
 }
 
 export function slugify(value: string) {
